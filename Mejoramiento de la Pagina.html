@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Loop - Macetas Ecológicas</title>
+  <style>
+    :root {
+      --verde: #2e7d32;
+      --verde-claro: #4caf50;
+      --beige: #f5e8c7;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+    }
+
+    header {
+      background: var(--verde);
+      color: white;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 2rem;
+      font-weight: 500;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/id/1015/1920/1080') center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      padding: 2rem;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--verde-claro);
+      color: white;
+      padding: 15px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1b5e20;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 80px 0;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 3rem;
+      color: var(--verde);
+    }
+
+    .about, .team {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      padding: 60px 40px;
+      margin-bottom: 60px;
+    }
+
+    .about p, .team p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-15px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-info h3 {
+      color: var(--verde);
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: var(--verde-claro);
+      margin: 15px 0;
+    }
+
+    .whatsapp-btn {
+      background: #25D366;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-size: 1.2rem;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .whatsapp-btn:hover {
+      background: #128C7E;
+    }
+
+    .team-members {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .member {
+      text-align: center;
+      max-width: 250px;
+    }
+
+    .member h3 {
+      color: var(--verde);
+      margin-top: 15px;
+    }
+
+    footer {
+      background: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .cobao-logo {
+      max-width: 180px;
+      margin: 30px auto 20px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menú de navegación -->
+  <header>
+    <nav>
+      <div class="logo">♻️ Green Loop</div>
+      <div class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#equipo">Equipo</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h1>Green Loop</h1>
+      <p>Macetas ecológicas hechas con tapas de botella recicladas</p>
+      <a href="#productos" class="btn">Ver productos</a>
+    </div>
+  </section>
+
+  <!-- Sobre el proyecto -->
+  <section id="nosotros">
+    <div class="about">
+      <h2>¿Por qué Green Loop?</h2>
+      <p>Green Loop nace con el propósito de transformar el problema de las tapas de plástico en una solución creativa y sostenible. Cada año se desechan millones de tapas que tardan siglos en degradarse. Nosotros las recolectamos, procesamos y convertimos en macetas resistentes y bonitas.</p>
+      
+      <p><strong>Lo hacemos porque:</strong></p>
+      <ul style="margin-left: 30px; font-size: 1.2rem;">
+        <li>Reducimos la contaminación por plásticos de un solo uso</li>
+        <li>Promovemos la economía circular</li>
+        <li>Demostramos que el reciclaje puede ser útil y estético</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Productos con tus fotos reales -->
+  <section id="productos">
+    <h2>Nuestras Macetas</h2>
+    
+    <div class="products">
+      
+      <!-- Producto 1 - Primera foto -->
+      <div class="product-card">
+        <img src="Inicio.jpeg" alt="Mini Loop - Maceta con suculenta">
+        <div class="product-info">
+          <h3>Mini Loop</h3>
+          <p>Ideal para suculentas y cactus pequeños</p>
+          <div class="price">$29 MXN</div>
+          <a href="https://wa.me/529531260008?text=Hola%2C%20me%20interesa%20la%20maceta%20Mini%20Loop" target="_blank" class="whatsapp-btn">
+            🛒 Comprar por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Producto 2 - Segunda foto -->
+      <div class="product-card">
+        <img src="Mejora.jpeg" alt="Loop Mediana">
+        <div class="product-info">
+          <h3>Loop Mediana</h3>
+          <p>Perfecta para plantas de interior medianas</p>
+          <div class="price">$49 MXN</div>
+          <a href="https://wa.me/529531260008?text=Hola%2C%20me%20interesa%20la%20maceta%20Loop%20Mediana" target="_blank" class="whatsapp-btn">
+            🛒 Comprar por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Producto 3 - Tercera foto -->
+      <div class="product-card">
+        <img src="Final.jpeg" alt="Loop Grande - Corona de tapas">
+        <div class="product-info">
+          <h3>Loop Grande</h3>
+          <p>Para plantas grandes y exteriores</p>
+          <div class="price">$99 MXN</div>
+          <a href="https://wa.me/529531260008?text=Hola%2C%20me%20interesa%20la%20maceta%20Loop%20Grande" target="_blank" class="whatsapp-btn">
+            🛒 Comprar por WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Equipo -->
+  <section id="equipo">
+    <div class="team">
+      <h2>Nuestro Equipo</h2>
+      <p style="text-align:center; font-size:1.3rem; margin-bottom:40px;">
+        Este proyecto fue realizado por:
+      </p>
+      
+      <div class="team-members">
+        <div class="member">
+          <h3>Itzel Guzmán Vidal</h3>
+        </div>
+        <div class="member">
+          <h3>Fabián Rivera Flores</h3>
+        </div>
+        <div class="member">
+          <h3>Cristofer Miranda Serrano</h3>
+        </div>
+      </div>
+
+      <p style="text-align:center; margin-top:50px; font-size:1.25rem;">
+        En colaboración con el<br>
+        <strong>Colegio de Bachilleres del Estado de Oaxaca (COBAO)</strong>
+      </p>
+
+      <img src="COBAO.jpeg" 
+           alt="Logotipo COBAO" 
+           class="cobao-logo"
+           onerror="this.src='https://via.placeholder.com/180x80/2e7d32/ffffff?text=COBAO';">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>♻️ Green Loop Proyecto PAEC| Macetas ecológicas hechas con amor</p>
+    <p>Santiago Chazumba • En colaboración con COBAO Pl. 18 </p>
+    <p>Contáctanos: <strong>+52 953 126 0008</strong></p>
+  </footer>
+
+</body>
+</html>ml>
